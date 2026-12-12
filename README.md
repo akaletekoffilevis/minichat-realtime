@@ -76,3 +76,7 @@ Consultez [FEATURES.md](FEATURES.md) pour la liste complète des fonctionnalité
 
 - **Email** : [koffilevis21@gmail.com](mailto:koffilevis21@gmail.com)
 - **GitHub** : [@akaletekoffilevis](https://github.com/akaletekoffilevis)
+
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
